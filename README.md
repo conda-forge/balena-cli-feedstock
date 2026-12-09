@@ -18,7 +18,6 @@ It can be used to manage fleets, devices, and projects. The CLI can also
 be used to develop balenaOS-based applications locally with balena preload
 and push commands.
 
-
 Current build status
 ====================
 

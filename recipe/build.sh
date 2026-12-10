@@ -33,7 +33,8 @@ done
 (
 	cd node_modules/usb
 	rm -rf libusb
-	node-gyp rebuild --use_system_libusb=true
+	# node-addon-api >=8.8 needs C++17, but usb's binding.gyp hardcodes -std=c++14
+	CXXFLAGS="${CXXFLAGS} -std=c++17" node-gyp rebuild --use_system_libusb=true
 )
 
 # Build the Go compose parser executable used by @balena/compose-parser

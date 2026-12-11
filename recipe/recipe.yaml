@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "26.0.1"
+  version: "26.1.1"
 
 package:
   name: balena-cli
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/balena-io/balena-cli/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: beb0e5ca1f27310490aeb613b69f1da8fe368d37dbdbf7fd6ecb6b41cf471ea8
+  sha256: c260757467b6de9026f892aec62491215752c85ca7a04e5917b204256d211878
 
 build:
   number: 0
